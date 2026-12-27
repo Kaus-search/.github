@@ -1,2 +1,2 @@
 # .github
-Kaus organization profile
+Wagon organization profile

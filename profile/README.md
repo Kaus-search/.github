@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://github.com/Kaus-search.png" width="96" alt="Kaus logo">
+  <img src="https://raw.githubusercontent.com/wagondb/.github/main/profile/wagon-mark.png" width="96" alt="Wagon logo">
 </p>
 
-<h1 align="center">Kaus</h1>
+<h1 align="center">Wagon</h1>
 
 <p align="center">
   A search engine in Rust for ranked feeds, where the numbers change more often than the documents.
@@ -10,14 +10,14 @@
 
 <p align="center">
   <a href="https://kaus.chithraguptha.com">Website</a> ·
-  <a href="https://github.com/Kaus-search/kausd#install">Install</a> ·
-  <a href="https://github.com/Kaus-search/kausd/blob/main/FEATURES.md">Features</a> ·
-  <a href="https://github.com/Kaus-search/kausd/blob/main/docs/migration.md">Migrating from OpenSearch</a>
+  <a href="https://github.com/wagondb/wagondb#install">Install</a> ·
+  <a href="https://github.com/wagondb/wagondb/blob/main/FEATURES.md">Features</a> ·
+  <a href="https://github.com/wagondb/wagondb/blob/main/docs/migration.md">Migrating from OpenSearch</a>
 </p>
 
 ---
 
-Kaus is built on [Tantivy](https://github.com/quickwit-oss/tantivy) and speaks an Elasticsearch-compatible HTTP API, so most existing queries and clients carry over. It runs as one binary, with no JVM to tune.
+Wagon is built on [Tantivy](https://github.com/quickwit-oss/tantivy) and speaks an Elasticsearch-compatible HTTP API, so most existing queries and clients carry over. It runs as one binary, with no JVM to tune.
 
 ### What makes it different
 
@@ -29,20 +29,20 @@ Kaus is built on [Tantivy](https://github.com/quickwit-oss/tantivy) and speaks a
 ### Try it in 30 seconds
 
 ```bash
-git clone https://github.com/Kaus-search/kausd && cd kausd
-docker compose up   # kausd on :8080, demo corpus and dashboard included
+git clone https://github.com/wagondb/wagondb && cd wagondb
+docker compose up   # wagond on :8080, demo corpus and dashboard included
 ```
 
 ### Repositories
 
 | Repository | What it is |
 |---|---|
-| [kausd](https://github.com/Kaus-search/kausd) | The search engine server, the `kausctl` CLI, the Kubernetes operator and the Helm chart (Rust, Apache-2.0) |
-| [kaus-clients](https://github.com/Kaus-search/kaus-clients) | Official clients for TypeScript, Python and Ruby |
-| [kaus](https://github.com/Kaus-search/kaus) | An interactive search engine built from first principles, for learning how each piece works |
+| [wagondb](https://github.com/wagondb/wagondb) | The search engine server, the `wagonctl` CLI, the Kubernetes operator and the Helm chart (Rust, Apache-2.0) |
+| [wagon-clients](https://github.com/wagondb/wagon-clients) | Official clients for TypeScript, Python, Ruby, Go, Rust and Java |
+| [search-engines-book](https://github.com/wagondb/search-engines-book) | An interactive search engine built from first principles, for learning how each piece works |
 
 ### Status
 
-Young, and honest about it: version 1.x, one author, no production users yet. Read [Is Kaus for you?](https://github.com/Kaus-search/kausd#is-kaus-for-you) before adopting it.
+Young, and honest about it: version 1.x, one author, no production users yet. Read [Is Wagon for you?](https://github.com/wagondb/wagondb#is-wagon-for-you) before adopting it.
 
-Bug reports and questions are welcome in [kausd issues](https://github.com/Kaus-search/kausd/issues).
+Bug reports and questions are welcome in [issues](https://github.com/wagondb/wagondb/issues).

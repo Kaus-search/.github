@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/wagondb.png" width="96" alt="Wagon logo">
+  <img src="https://github.com/wagonse.png" width="96" alt="Wagon logo">
 </p>
 
 <h1 align="center">Wagon</h1>
@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://kaus.chithraguptha.com">Website</a> ·
-  <a href="https://github.com/wagondb/wagondb#install">Install</a> ·
-  <a href="https://github.com/wagondb/wagondb/blob/main/FEATURES.md">Features</a> ·
-  <a href="https://github.com/wagondb/wagondb/blob/main/docs/migration.md">Migrating from OpenSearch</a>
+  <a href="https://github.com/wagonse/wagon#install">Install</a> ·
+  <a href="https://github.com/wagonse/wagon/blob/main/FEATURES.md">Features</a> ·
+  <a href="https://github.com/wagonse/wagon/blob/main/docs/migration.md">Migrating from OpenSearch</a>
 </p>
 
 ---
@@ -29,7 +29,7 @@ Wagon is built on [Tantivy](https://github.com/quickwit-oss/tantivy) and speaks 
 ### Try it in 30 seconds
 
 ```bash
-git clone https://github.com/wagondb/wagondb && cd wagondb
+git clone https://github.com/wagonse/wagon && cd wagon
 docker compose up   # wagond on :8080, demo corpus and dashboard included
 ```
 
@@ -37,12 +37,12 @@ docker compose up   # wagond on :8080, demo corpus and dashboard included
 
 | Repository | What it is |
 |---|---|
-| [wagondb](https://github.com/wagondb/wagondb) | The search engine server, the `wagonctl` CLI, the Kubernetes operator and the Helm chart (Rust, Apache-2.0) |
-| [wagon-clients](https://github.com/wagondb/wagon-clients) | Official clients for TypeScript, Python, Ruby, Go, Rust and Java |
-| [search-engines-book](https://github.com/wagondb/search-engines-book) | An interactive search engine built from first principles, for learning how each piece works |
+| [wagon](https://github.com/wagonse/wagon) | The search engine server, the `wagonctl` CLI, the Kubernetes operator and the Helm chart (Rust, Apache-2.0) |
+| [wagon-clients](https://github.com/wagonse/wagon-clients) | Official clients for TypeScript, Python, Ruby, Go, Rust and Java |
+| [search-engines-book](https://github.com/wagonse/search-engines-book) | An interactive search engine built from first principles, for learning how each piece works |
 
 ### Status
 
-Young, and honest about it: version 1.x, one author, no production users yet. Read [Is Wagon for you?](https://github.com/wagondb/wagondb#is-wagon-for-you) before adopting it.
+Young, and honest about it: version 1.x, one author, no production users yet. Read [Is Wagon for you?](https://github.com/wagonse/wagon#is-wagon-for-you) before adopting it.
 
-Bug reports and questions are welcome in [issues](https://github.com/wagondb/wagondb/issues).
+Bug reports and questions are welcome in [issues](https://github.com/wagonse/wagon/issues).

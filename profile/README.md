@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wagondb/.github/main/profile/wagon-mark.png" width="96" alt="Wagon logo">
+  <img src="https://github.com/wagondb.png" width="96" alt="Wagon logo">
 </p>
 
 <h1 align="center">Wagon</h1>
